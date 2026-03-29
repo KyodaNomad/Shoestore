@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShoeStore</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body { font-family: 'Segoe UI', system-ui, sans-serif; }
+  </style>
+</head>
+<body class="bg-gray-100">
+
+  <!-- Header -->
+  <header class="bg-[#E0F2F1] py-3 sticky top-0 z-50 shadow">
+    <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+      <h1 class="text-3xl font-bold tracking-wider">SHOESTORE</h1>
+      
+      <nav class="flex items-center gap-8 text-sm font-medium">
+        <a href="#" class="hover:text-teal-600">Home</a>
+        <a href="#" class="hover:text-teal-600">Men</a>
+        <a href="#" class="hover:text-teal-600">Women</a>
+        <a href="#" class="hover:text-teal-600">Sport</a>
+        <a href="#" class="hover:text-teal-600">Sale</a>
+        <a href="#" class="hover:text-teal-600">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-6">
+        <i class="fas fa-shopping-cart text-2xl cursor-pointer hover:text-teal-600"></i>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="max-w-7xl mx-auto px-6 mt-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+    
+    <!-- Left Banner - RUN -->
+    <div class="lg:col-span-4 rounded-2xl overflow-hidden h-96 lg:h-full">
+      <img src="Running-shoes-poster-template-creative-design-vector-02.jpg" alt="RUN" class="w-full h-full object-cover">
+    </div>
+
+    <!-- Center Text -->
+    <div class="lg:col-span-4 flex items-center justify-center text-center px-4">
+      <h2 class="text-3xl font-bold leading-tight text-gray-800">
+        NHỮNG MẪU GIÀY<br>ĐANG ĐƯỢC ƯA CHUỘNG
+      </h2>
+    </div>
+
+    <!-- Right Banner - JUST DO IT -->
+    <div class="lg:col-span-4 rounded-2xl overflow-hidden h-96 lg:h-full">
+      <img src="365065_cat-1710082736187.jpg" alt="JUST DO IT" class="w-full h-full object-cover">
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="max-w-7xl mx-auto px-6 mt-12">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      
+      <!-- Product 1: Cloudmonster -->
+      <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition">
+        <div class="h-72 bg-white flex items-center justify-center p-6">
+          <img src="3MG10054859-3.jpg" alt="Cloudmonster 3" class="h-full object-contain">
+        </div>
+        <div class="p-6 text-center">
+          <p class="text-sm text-gray-600">Giày chạy bộ nữ</p>
+          <h3 class="font-semibold mt-1 text-lg">Cloudmonster 3</h3>
+          <p class="text-red-600 font-bold mt-3 text-2xl">5.900.000đ</p>
+          <button class="mt-5 w-full bg-blue-600 hover:bg-blue-700 text-white py-3.5 rounded-xl font-medium transition">
+            Buy
+          </button>
+        </div>
+      </div>
+
+      <!-- Product 2: K Frame -->
+      <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition">
+        <div class="h-72 bg-white flex items-center justify-center p-6">
+          <img src="04597-074-original_55b3a94c-ae4f-400f-bb8b-83f0fb10c69d_800x.jpg" alt="K Frame" class="h-full object-contain">
+        </div>
+        <div class="p-6 text-center">
+          <p class="text-sm text-gray-600">Giày tennis nam</p>
+          <h3 class="font-semibold mt-1 text-lg">K Frame</h3>
+          <p class="text-red-600 font-bold mt-3 text-2xl">3.900.000đ</p>
+          <button class="mt-5 w-full bg-blue-600 hover:bg-blue-700 text-white py-3.5 rounded-xl font-medium transition">
+            Buy
+          </button>
+        </div>
+      </div>
+
+      <!-- Product 3: Sneakers Unisex -->
+      <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition">
+        <div class="h-72 bg-white flex items-center justify-center p-6">
+          <img src="001_74685_1_1f0cc9f8c98f4751867ab7d04ce90f44_master.jpg" alt="Sneakers" class="h-full object-contain">
+        </div>
+        <div class="p-6 text-center">
+          <p class="text-sm text-gray-600">Giày sneakers unisex</p>
+          <h3 class="font-semibold mt-1 text-lg">Cổ thấp</h3>
+          <p class="text-red-600 font-bold mt-3 text-2xl">4.290.000đ</p>
+          <button class="mt-5 w-full bg-blue-600 hover:bg-blue-700 text-white py-3.5 rounded-xl font-medium transition">
+            Buy
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promo Banner -->
+  <div class="max-w-7xl mx-auto px-6 mt-12">
+    <div class="bg-teal-500 text-white text-center py-7 rounded-2xl font-medium text-lg shadow">
+      Nhập mã: <span class="font-bold">Firsttime</span> - giảm 10% cho đơn hàng đầu tiên
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="mt-16 bg-gray-800 text-gray-400 py-8">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center text-sm">
+      <div>Địa chỉ shop: Tp.Hồ Chí Minh</div>
+      <div class="flex items-center gap-2 mt-4 md:mt-0">
+        <span>Hotline:</span>
+        <span class="text-white font-medium">0376035408 (Zalo)</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
